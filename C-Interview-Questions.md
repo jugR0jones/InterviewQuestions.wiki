@@ -39,4 +39,15 @@ The choice of macros is determined by the requirements for speed or program size
 **What is a break statement?**
 A break statement is found in the body of loop and is used to break out of the loop. This passes control to the statement immediately following the body of the loop.
 
+**Differentiate between the = and == symbols**
+The '=' symbol is used to assign a value to a given variable. The '==' symbol is a relational operator, that is used to compare two values.
+
+**What are actual arguments?**
+Some functions are created to perform an action on values. In order to use these functions in different places, it is necessary to supply values. These values that are passed into the function are called actual arguments.
+
+**What is a newline escape sequence?**
+A newline escape sequence is usually indicated by "\n" on Windows machines, and sometimes by "\n\r" on other systems.
+This inserts a new line in output data.
+
+
 
