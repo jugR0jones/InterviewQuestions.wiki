@@ -26,3 +26,17 @@ There are two types of endless loops:
 Endless loops are sometimes called infinite loops.
 
 **Why are all header files not declared in every C program?**
+Declaring all header files in every program would lead to an increase in overall file size and load of the program.
+The choice of header files that you want to declare depends on the commands and functions you want to use.
+Each header file contains different commands and functions.
+
+**Which one would you prefer - a macro or a function?**
+Macros are expanded inline. The pre-processor will replace the call to the macro, with the actual code defined by the macro. This means there is no overhead in using a macro.
+Using a macro in multiple places, can lead to larger binary file which takes longer to load and is slower to execute.
+Macros are usually small, and the syntax used to define larger, multi-line macros can make the code harder to manager.
+The choice of macros is determined by the requirements for speed or program size. If there are lots of small, repeated code sections then a macro would be the better choice. If the program requires a large number of unique code lines, then a function is preferred.
+
+**What is a break statement?**
+A break statement is found in the body of loop and is used to break out of the loop. This passes control to the statement immediately following the body of the loop.
+
+
