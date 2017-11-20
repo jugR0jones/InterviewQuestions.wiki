@@ -69,4 +69,16 @@ Placing comment symbols /* */ around code isolates code that the coder believes 
 If the code is correct, the comments can be removed without needing to retype the code.
 IF the code is wrong, you can just remove it.
 
+## Memory Allocation
+**What are the different dynamic allocation memory techniques?**
+The process of allocating memory at run time is called dynamic memory allocation. This memory is allocated from a region of memory called the heap. Various functions can be used to allow memory, such as malloc(), calloc() and realloc().
+* **malloc()**: This function allocates memory dynamically. eg. byte* ptr = (byte*)malloc(1000); The pointer returned must be typecast to ensure it is used correctly. The allocated memory is not automatically set to zero or predefined values and will contain unknown values.
+* **calloc()**: The calloc() function is used to allocate multiple blocks of memory. eg. int *ptr = (int*)calloc(4, sizeof(int)). This allocates 4 blocks of memory, each block is the size of an integer. Data in each block is set to zero.
+* **realloc()**: Used to increase or decrease the memory previously allocated by either malloc() or calloc(). The memory that was previously allocated is not destroyed. eg. ptr = (int*)realloc(ptr, 2000);. The first parameter is a pointer to the block of memory that was previously allocated by malloc() or calloc(). The second argument is the new size of the memory block.
 
+**What is the different between malloc() and calloc()?**
+* calloc() takes two parameters, the number of blocks and the size of each block, while malloc() takes one, the size of the block.
+* Memory allocated by calloc() is initialized to zero while memory allocated by malloc() contains garbage.
+
+**How will you free the memory that is allocated at run time?**
+The dynamically allocated memory is not automatically released and will exist until the program is terminated. It is the programmer's responsibility to free the memory when it is no longer in use. The free() function is used to release the memory that is allocated at run time. eg free(ptr);
