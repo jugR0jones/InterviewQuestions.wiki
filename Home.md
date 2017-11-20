@@ -26,3 +26,7 @@ Whiteboard questions are those questions asked in an interview that require you 
 * C
 * C++
 * C#
+
+## Technical Questions
+* C#
+http://www.cram.com/flashcards/technical-interview-questions-c-424257
