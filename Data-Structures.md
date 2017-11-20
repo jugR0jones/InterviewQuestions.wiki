@@ -51,7 +51,7 @@ A binary tree can be converted to an extended binary tree by adding special node
 The extended binary tree is a strict binary tree, which means each node has either 0 or 2 children. The path length of any node is the number of edges traversed from the that node to the root. The internal path length of a binary tree is the sum of path lengths of all internal nodes and external path length of a binary tree is the sum of path lengths of all external nodes.
 
 **Describe an AVL tree, or height-balanced binary search tree**
-
+An AVL tree is a Binary Search Tree (BST) there the difference in the height of the left and right subtrees of any node can at most be one. This difference in height between the left and right subtrees of a node is called the balance factor. In AVL trees, the possible values of the balance factor are -1, 0 and 1.
 
 ## Stacks
 
