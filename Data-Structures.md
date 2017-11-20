@@ -1,3 +1,5 @@
+## Hashing
+
 **What is hashing? Describe in brief**
 Hashing is a technique where search time is independent of the number of items or elements, greatly reducing the time to search for items. A hash function is used to generate an address from a key. This address is then used as an address index into an array.
 When choosing a hash function, one needs to consider:
@@ -48,5 +50,28 @@ The minimum number of nodes in a complete binary tree is 2<sup>h-1</sup> and the
 A binary tree can be converted to an extended binary tree by adding special nodes, called external nodes, to leaf nodes and nodes that have only one child. An extended binary tree is also called a 2-tree because all nodes have two children.
 The extended binary tree is a strict binary tree, which means each node has either 0 or 2 children. The path length of any node is the number of edges traversed from the that node to the root. The internal path length of a binary tree is the sum of path lengths of all internal nodes and external path length of a binary tree is the sum of path lengths of all external nodes.
 
+**Describe an AVL tree, or height-balanced binary search tree**
 
 
+## Stacks
+
+**What are different applications of a Stack?**
+Some of the applications of a stack are:
+* Store the list of arguments in a function call.
+* Store the list of functions that are called at run-time in the order in which they are called.
+* Reverse the order of data, ie a string.
+* Checking the validity of an expression containing nested parenthesis.
+* Conversion of infix expressions to postfix.
+
+**How will you check the validity of an expression containing nested parenthesis?**
+The expression will be valid if it satisfies the following two conditions:
+* The total number of left parenthesis should equal the number of right parenthesis.
+* For every right parenthesis, there should be a matching left parenthesis at the same level.
+These conditions can be verified using a stack:
+1. Create an empty stack.
+2. Scan the symbols of the expression from left to right.
+3. If the symbol is a left parenthesis the push it on to the stack.
+4. If the symbol is a right parenthesis:
+    A. If the stack is empty, then the expression is invalid because there is no matching left parenthesis.
+    B. If the stack is not empty, pop an element from the stack. If the popped element is not a left parenthesis then the expression is invalid.
+5. After scanning all symbols in the expression, if the stack is empty then the expression is valid, otherwise the expression is invalid because there are more left parenthesis than right parenthesis.
