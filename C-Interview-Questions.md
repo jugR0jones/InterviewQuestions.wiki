@@ -49,5 +49,24 @@ Some functions are created to perform an action on values. In order to use these
 A newline escape sequence is usually indicated by "\n" on Windows machines, and sometimes by "\n\r" on other systems.
 This inserts a new line in output data.
 
+**What are pre-processor directives?"
+Pre-processor directives are placed at the beginning of a C program. They begin with a '#' symbol.
+This is where library files are specified, and macros are defined.
+
+**What are compound statements?**
+Compound statements are made up of two or more program statements which are executed together.
+Curly brackets ("{", "}") are placed before and after compound statements.
+They are usually used while handling conditions.
+
+**Is it possible to pass an entire structure to functions?**
+
+
+## Debugging
+
+**How does placing some code lines between the comment symbol help in debugging code?**
+~This description needs to be reviewed~
+Placing comment symbols /* */ around code isolates code that the coder believes might be causing the errors in the program without deleting it.
+If the code is correct, the comments can be removed without needing to retype the code.
+IF the code is wrong, you can just remove it.
 
 
