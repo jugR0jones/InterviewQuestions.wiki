@@ -7,7 +7,9 @@
 These are questions where the answers can be discussed and do not require any further material or equipment.
 * Junior Questions
     - [C Questions](https://github.com/jugR0jones/InterviewQuestions/wiki/C-Interview-Questions)
+* [Mid-Level Questions]()
 * Senior Questions
+See also: https://github.com/MaximAbramchuck/awesome-interview-questions#c-2
 
 ## Whiteboard Questions
 Whiteboard questions are those questions asked in an interview that require you to solve a problem, usually in front of a whiteboard.
